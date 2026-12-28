@@ -23,6 +23,7 @@
 ## Summer Schools in 2027
 Name | Venue | Date | Deadline :alarm_clock: | Organizers | Fee :euro: | Scholarship :droplet:
 ------|--|---|---|--|-|--|
+[Bumblekite Machine Learning Spring School in Health, Care and Biosciences]([https://www.bumblekite.com/bumblekite-27]) | Ray Dolby Centre, The Cavendish Laboratory, Cambridge, UK | 11 - 17th April 2027 | 22nd January 2027 | Sunfleck | 2150 EUR students, 4060 EUR non-students | No financial support available
 [8th International Artificial Intelligence Summer School – IAISS 2027](https://2027.iaiss.cc/) | Riva del Sole Resort & SPA, Castiglione della Pescaia, Tuscany, Italy | 19 - 23 September 2027 | 15 April 2027 | ICAS; directors: Giuseppe Nicosia, Panos Pardalos and Giuseppe Di Fatta | 580 Euros; mandatory accommodation extra | No financial support available
 [Mediterranean Machine Learning Summer School (M2L 2027)](https://www.m2lschool.org/) | Barcelona, Spain | 30 August – 3 September 2027 | TBA  | Mediterranean AI/ML community | Fee  | To be confirmed
 [Quantum Computing Summer School Fellowship (LANL 2027)](https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool) | Los Alamos, USA (Los Alamos National Laboratory) | 7 June – 13 August 2027 | 17 January 2027 | Los Alamos National Laboratory (LANL) | Paid fellowship for 20 fellows| No fee
